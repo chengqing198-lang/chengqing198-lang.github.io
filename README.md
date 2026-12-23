@@ -19,7 +19,7 @@ To export a résumé, open `cv.html`, choose the language and select **Download 
 ## Research and maintenance
 
 - `index.html` lists six preprints with concept and version DOIs for each paper and its software, plus the independent csaudit release. When updating a row, check the version DOI and corresponding GitHub tag together.
-- `posts/` contains three standalone articles. Their figures are inline SVG. Each display equation is plain TeX inside a div with class `equation`.
+- `posts/` contains four standalone articles. Their figures are inline SVG. Each display equation is plain TeX inside a div with class `equation`.
 - The 260.6× result concerns RMSE. Tail calculations depend on the assumptions stated in the carbon note. The water note uses illustrative costs for the W4/W5 dollar contrast. The credit examples are hypothetical.
 - `assets/styles.css` includes responsive and print rules. `assets/site.js` handles language, printing and equations. The terrain illustration is schematic.
 
